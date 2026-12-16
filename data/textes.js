@@ -1,5 +1,5 @@
 // Généré par scripts/collect-veille.mjs — ne pas éditer à la main.
-// Veille réglementaire HSE Côte d'Ivoire. Dernier run : 2026-12-16T02:00:16.114Z
+// Veille réglementaire HSE Côte d'Ivoire. Dernier run : 2026-12-16T16:51:51.235Z
 // 119 texte(s) au registre, dont 0 nouveau(x) ce run.
 
 export const textesEnrichis = [
