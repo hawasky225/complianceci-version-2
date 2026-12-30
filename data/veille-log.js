@@ -1,18 +1,18 @@
 // Généré par scripts/collect-veille.mjs — ne pas éditer à la main.
-// Journal d'accessibilité des sources, run du 2026-12-29.
+// Journal d'accessibilité des sources, run du 2026-12-30.
 
 export const dernierRun = {
-  "date": "2026-12-29",
-  "horodatage": "2026-12-29T14:41:15.175Z",
+  "date": "2026-12-30",
+  "horodatage": "2026-12-30T13:50:19.749Z",
   "sourcesActives": 12,
   "sourcesBloquees": 3,
-  "sourcesAccessibles": 10,
-  "textesRetenus": 74,
-  "nbNouveaux": 0,
-  "nbMisAJour": 74,
-  "totalRegistre": 121,
+  "sourcesAccessibles": 9,
+  "textesRetenus": 72,
+  "nbNouveaux": 1,
+  "nbMisAJour": 71,
+  "totalRegistre": 122,
   "parStatut": {
-    "a_analyser": 121,
+    "a_analyser": 122,
     "validee": 0,
     "hors_scope": 0,
     "en_base": 0
@@ -20,18 +20,18 @@ export const dernierRun = {
 };
 
 export const logSources = [
-  {"source":"CNDJ — Bibliothèque juridique","sourceId":"cndj","domaine":"Transversal","url":"https://biblio.cndj.ci/search/textes?type=1","statutAcces":"Accessible","liensAnalyses":174,"alertesRetenues":3,"dureeMs":83080,"commentaire":"174 lien(s) analysé(s), 3 retenu(s) après filtre HSE."},
-  {"source":"Ministère de l'Environnement et de la Transition Écologique","sourceId":"environnement","domaine":"Environnement","url":"https://www.environnement.gouv.ci/actualites","statutAcces":"Accessible","liensAnalyses":154,"alertesRetenues":32,"dureeMs":5600,"commentaire":"154 lien(s) analysé(s), 32 retenu(s) après filtre HSE."},
-  {"source":"CIAPOL — Centre Ivoirien Antipollution","sourceId":"ciapol","domaine":"Environnement","url":"https://ciapol.ci/","statutAcces":"Accessible","liensAnalyses":7,"alertesRetenues":0,"dureeMs":4866,"commentaire":"7 lien(s) analysé(s), 0 retenu(s) après filtre HSE."},
-  {"source":"ONPC — Office National de la Protection Civile","sourceId":"onpc","domaine":"Incendie / Sécurité","url":"https://www.onpc-ci.org/actualite","statutAcces":"Accessible","liensAnalyses":5,"alertesRetenues":0,"dureeMs":1977,"commentaire":"ONPC — Office National de la Protection Civile : HTTP 404 sur https://www.onpc-ci.org/actualite"},
-  {"source":"CNPS — Caisse Nationale de Prévoyance Sociale","sourceId":"cnps","domaine":"Social / CNPS","url":"https://www.cnps.ci/","statutAcces":"Accessible","liensAnalyses":20,"alertesRetenues":0,"dureeMs":2782,"commentaire":"20 lien(s) analysé(s), 0 retenu(s) après filtre HSE."},
-  {"source":"Ministère de l'Emploi et de la Protection Sociale","sourceId":"emploi","domaine":"SST / Travail","url":"https://www.emploi.gouv.ci/accueil","statutAcces":"Échec","liensAnalyses":0,"alertesRetenues":0,"dureeMs":1171,"commentaire":"Ministère de l'Emploi et de la Protection Sociale : HTTP 403 sur https://www.emploi.gouv.ci/accueil"},
-  {"source":"Ministère des Mines, du Pétrole et de l'Énergie","sourceId":"energie","domaine":"Énergie","url":"https://www.energie.gouv.ci/energie/textes-et-lois","statutAcces":"Accessible","liensAnalyses":22,"alertesRetenues":1,"dureeMs":4902,"commentaire":"22 lien(s) analysé(s), 1 retenu(s) après filtre HSE."},
-  {"source":"ANARE-CI — Régulation du secteur électricité","sourceId":"anare","domaine":"Énergie","url":"https://anare.ci/documents/lois-et-reglementation/les-decrets/","statutAcces":"Accessible","liensAnalyses":148,"alertesRetenues":1,"dureeMs":6500,"commentaire":"148 lien(s) analysé(s), 1 retenu(s) après filtre HSE."},
-  {"source":"Ministère des Transports","sourceId":"transports","domaine":"Transport / TMD","url":"https://transports.gouv.ci/","statutAcces":"Accessible","liensAnalyses":104,"alertesRetenues":0,"dureeMs":2563,"commentaire":"104 lien(s) analysé(s), 0 retenu(s) après filtre HSE."},
-  {"source":"Portail officiel du Gouvernement","sourceId":"gouv","domaine":"Transversal","url":"https://www.gouv.ci/actualites","statutAcces":"Accessible","liensAnalyses":2624,"alertesRetenues":37,"dureeMs":5077,"commentaire":"2624 lien(s) analysé(s), 37 retenu(s) après filtre HSE."},
-  {"source":"Loidici — veille juridique ivoirienne","sourceId":"loidici","domaine":"Transversal","url":"https://loidici.biz/","statutAcces":"Accessible","liensAnalyses":31,"alertesRetenues":0,"dureeMs":2171,"commentaire":"31 lien(s) analysé(s), 0 retenu(s) après filtre HSE."},
-  {"source":"SGG — Documenthèque","sourceId":"sgg-documentheque","domaine":"Transversal","url":"https://www.sgg.gouv.ci/documentheque.php?id_cas=2","statutAcces":"Échec","liensAnalyses":0,"alertesRetenues":0,"dureeMs":6403,"commentaire":"SGG — Documenthèque : CERT_HAS_EXPIRED sur https://www.sgg.gouv.ci/documentheque.php?id_cas=2"},
+  {"source":"CNDJ — Bibliothèque juridique","sourceId":"cndj","domaine":"Transversal","url":"https://biblio.cndj.ci/search/textes?type=1","statutAcces":"Échec","liensAnalyses":0,"alertesRetenues":0,"dureeMs":215974,"commentaire":"CNDJ Loi p1 : UND_ERR_CONNECT_TIMEOUT ; CNDJ Ordonnance p1 : UND_ERR_CONNECT_TIMEOUT ; CNDJ Décret p1 : UND_ERR_CONNECT_TIMEOUT ; CNDJ Arrêté p1 : UND_ERR_CONNECT_TIMEOUT ; CNDJ Arrêté interministériel p1 : UND_ERR_CONNECT_TIMEOUT ; CNDJ Circulaire p1 : UND_ERR_CONNECT_TIMEOUT"},
+  {"source":"Ministère de l'Environnement et de la Transition Écologique","sourceId":"environnement","domaine":"Environnement","url":"https://www.environnement.gouv.ci/actualites","statutAcces":"Accessible","liensAnalyses":155,"alertesRetenues":33,"dureeMs":6509,"commentaire":"155 lien(s) analysé(s), 33 retenu(s) après filtre HSE."},
+  {"source":"CIAPOL — Centre Ivoirien Antipollution","sourceId":"ciapol","domaine":"Environnement","url":"https://ciapol.ci/","statutAcces":"Accessible","liensAnalyses":7,"alertesRetenues":0,"dureeMs":3163,"commentaire":"7 lien(s) analysé(s), 0 retenu(s) après filtre HSE."},
+  {"source":"ONPC — Office National de la Protection Civile","sourceId":"onpc","domaine":"Incendie / Sécurité","url":"https://www.onpc-ci.org/actualite","statutAcces":"Accessible","liensAnalyses":5,"alertesRetenues":0,"dureeMs":2624,"commentaire":"ONPC — Office National de la Protection Civile : HTTP 404 sur https://www.onpc-ci.org/actualite"},
+  {"source":"CNPS — Caisse Nationale de Prévoyance Sociale","sourceId":"cnps","domaine":"Social / CNPS","url":"https://www.cnps.ci/","statutAcces":"Accessible","liensAnalyses":20,"alertesRetenues":0,"dureeMs":3169,"commentaire":"20 lien(s) analysé(s), 0 retenu(s) après filtre HSE."},
+  {"source":"Ministère de l'Emploi et de la Protection Sociale","sourceId":"emploi","domaine":"SST / Travail","url":"https://www.emploi.gouv.ci/accueil","statutAcces":"Échec","liensAnalyses":0,"alertesRetenues":0,"dureeMs":2811,"commentaire":"Ministère de l'Emploi et de la Protection Sociale : HTTP 403 sur https://www.emploi.gouv.ci/accueil"},
+  {"source":"Ministère des Mines, du Pétrole et de l'Énergie","sourceId":"energie","domaine":"Énergie","url":"https://www.energie.gouv.ci/energie/textes-et-lois","statutAcces":"Accessible","liensAnalyses":22,"alertesRetenues":1,"dureeMs":7791,"commentaire":"22 lien(s) analysé(s), 1 retenu(s) après filtre HSE."},
+  {"source":"ANARE-CI — Régulation du secteur électricité","sourceId":"anare","domaine":"Énergie","url":"https://anare.ci/documents/lois-et-reglementation/les-decrets/","statutAcces":"Accessible","liensAnalyses":148,"alertesRetenues":1,"dureeMs":7937,"commentaire":"148 lien(s) analysé(s), 1 retenu(s) après filtre HSE."},
+  {"source":"Ministère des Transports","sourceId":"transports","domaine":"Transport / TMD","url":"https://transports.gouv.ci/","statutAcces":"Accessible","liensAnalyses":104,"alertesRetenues":0,"dureeMs":3482,"commentaire":"104 lien(s) analysé(s), 0 retenu(s) après filtre HSE."},
+  {"source":"Portail officiel du Gouvernement","sourceId":"gouv","domaine":"Transversal","url":"https://www.gouv.ci/actualites","statutAcces":"Accessible","liensAnalyses":2626,"alertesRetenues":37,"dureeMs":5427,"commentaire":"2626 lien(s) analysé(s), 37 retenu(s) après filtre HSE."},
+  {"source":"Loidici — veille juridique ivoirienne","sourceId":"loidici","domaine":"Transversal","url":"https://loidici.biz/","statutAcces":"Accessible","liensAnalyses":31,"alertesRetenues":0,"dureeMs":2351,"commentaire":"31 lien(s) analysé(s), 0 retenu(s) après filtre HSE."},
+  {"source":"SGG — Documenthèque","sourceId":"sgg-documentheque","domaine":"Transversal","url":"https://www.sgg.gouv.ci/documentheque.php?id_cas=2","statutAcces":"Échec","liensAnalyses":0,"alertesRetenues":0,"dureeMs":6907,"commentaire":"SGG — Documenthèque : CERT_HAS_EXPIRED sur https://www.sgg.gouv.ci/documentheque.php?id_cas=2"},
   {"source":"SGG — Journal Officiel","sourceId":"sgg-jo","domaine":"Transversal","url":"https://www.sgg.gouv.ci/jo.php","statutAcces":"À vérifier manuellement","liensAnalyses":0,"alertesRetenues":0,"dureeMs":0,"commentaire":"Page servie normalement mais protégée par identifiant : la consultation du JO exige un code de téléchargement délivré par le service JO du SGG (+225 20 32 59 66). Ce n'est pas un blocage technique.","action":"Obtenir un compte JO auprès du SGG, puis ajouter l'authentification à cette source. C'est la source la plus complète du dispositif."},
   {"source":"ANDE — Agence Nationale De l'Environnement","sourceId":"ande","domaine":"Environnement","url":"https://ande-ci.com/","statutAcces":"À vérifier manuellement","liensAnalyses":0,"alertesRetenues":0,"dureeMs":0,"commentaire":"Certificat TLS du site expiré le 12/12/2024 : toute connexion HTTPS vérifiée échoue. Le contenu est servi normalement une fois la vérification désactivée, ce que la veille ne fait pas volontairement.","action":"Signaler l'expiration à l'ANDE. À défaut, consultation manuelle."},
   {"source":"Présidence — communiqués du Conseil des ministres","sourceId":"presidence","domaine":"Transversal","url":"https://www.presidence.ci/communiques-ministres/","statutAcces":"À vérifier manuellement","liensAnalyses":0,"alertesRetenues":0,"dureeMs":0,"commentaire":"Chaîne TLS incomplète (certificat intermédiaire absent) : les clients stricts refusent la connexion. Le site répond par ailleurs 403 aux User-Agents identifiés comme robots.","action":"Les décisions du Conseil des ministres restent captées via le portail gouv.ci/actualites, qui les relaie."}
